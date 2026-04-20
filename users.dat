@@ -1,0 +1,8 @@
+# OBS Python Benchmark Tool - 用户凭证文件
+# 格式: username, access_key_id, secret_access_key
+#
+# ⚠️ 安全警告: 请勿将此文件提交到代码仓库！
+#
+# 示例:
+# user1, YOUR_ACCESS_KEY_1, YOUR_SECRET_KEY_1
+# user2, YOUR_ACCESS_KEY_2, YOUR_SECRET_KEY_2
